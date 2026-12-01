@@ -15,6 +15,7 @@
 | `linuxmaster` | 리눅스마스터 (1·2급) | 한국정보통신진흥협회 (KAIT) | 내장 공식 일정 (2027년 2701·2702회) |
 | `comhwal` | 컴퓨터활용능력 (컴활) | 대한상공회의소 | 상시 시험 안내 및 공식 링크 |
 | `aice_associate` | AICE Associate | KT · 한국경제신문 | 내장 공식 일정 (2026년 6회·2027년 1회) |
+| `claude_cert` | Anthropic Claude 자격증 | Anthropic (Pearson VUE) | 상시 시험 안내 및 개편 일정 |
 
 ## 슬래시 명령어
 

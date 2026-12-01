@@ -88,6 +88,15 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         category="IT/데이터",
         aliases=("aice", "aiceassociate", "에이스", "에이스어소시에이트"),
     ),
+    CertMetadata(
+        cert_id="claude_cert",
+        name="Anthropic Claude 자격증",
+        organizer="Anthropic (Pearson VUE)",
+        official_url="https://www.pearsonvue.com",
+        category="IT/데이터",
+        aliases=("클로드", "claude", "앤트로픽", "anthropic", "ccar", "ccdv", "ccao"),
+        is_always_open=True,
+    ),
 )
 
 
@@ -103,6 +112,7 @@ def _build_providers() -> dict[str, ScheduleProvider]:
         "linuxmaster": BuiltinScheduleProvider(cert_map["linuxmaster"]),
         "comhwal": BuiltinScheduleProvider(cert_map["comhwal"]),
         "aice_associate": BuiltinScheduleProvider(cert_map["aice_associate"]),
+        "claude_cert": BuiltinScheduleProvider(cert_map["claude_cert"]),
     }
 
 

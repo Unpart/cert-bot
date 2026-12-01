@@ -200,5 +200,23 @@
         "note": "세부 일정은 공식 홈페이지(aice.study) 공지사항 확인 권장"
       }
     ]
+  },
+  "claude_cert": {
+    "sessions": [
+      {
+        "round_name": "시험 개편 적용 (Foundations / Architect)",
+        "registration": "Anthropic Partner Academy 승인 후 Pearson VUE 상시 예약",
+        "exam_date": "2026-12-07",
+        "result_date": "시험 종료 즉시 결과 확인",
+        "note": "2026-12-07부터 70문항(채점 60+비채점 10) / 120분 개편 적용"
+      },
+      {
+        "round_name": "상시 시험 (Pearson VUE OnVUE / 시험센터)",
+        "registration": "시험 48시간 전까지 변경·취소 가능 (재응시 대기: 14일→30일→90일)",
+        "exam_date": "연중 상시 시행 (온라인 감독 / 오프라인 센터)",
+        "result_date": "합격 기준 720 / 1000점 (유효기간 12개월)",
+        "note": "Associate($99) · Developer($125) · Architect($125~$175)"
+      }
+    ]
   }
 }
