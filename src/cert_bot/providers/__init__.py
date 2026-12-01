@@ -80,6 +80,14 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         aliases=("컴활", "컴퓨터활용능력", "컴활1급", "컴활2급", "comhwal"),
         is_always_open=True,
     ),
+    CertMetadata(
+        cert_id="aice_associate",
+        name="AICE Associate",
+        organizer="KT · 한국경제신문",
+        official_url="https://aice.study",
+        category="IT/데이터",
+        aliases=("aice", "aiceassociate", "에이스", "에이스어소시에이트"),
+    ),
 )
 
 
@@ -94,6 +102,7 @@ def _build_providers() -> dict[str, ScheduleProvider]:
         "opic": BuiltinScheduleProvider(cert_map["opic"]),
         "linuxmaster": BuiltinScheduleProvider(cert_map["linuxmaster"]),
         "comhwal": BuiltinScheduleProvider(cert_map["comhwal"]),
+        "aice_associate": BuiltinScheduleProvider(cert_map["aice_associate"]),
     }
 
 

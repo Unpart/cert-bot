@@ -182,5 +182,23 @@
         "note": "KORCHAM PASS 앱 또는 license.korcham.net 에서 잔여 좌석 확인"
       }
     ]
+  },
+  "aice_associate": {
+    "sessions": [
+      {
+        "round_name": "2026년 제6회 정기검정",
+        "registration": "2026-11-23 ~ 2026-12-11",
+        "exam_date": "2026-12-18 ~ 2026-12-19",
+        "result_date": "2027-01-02",
+        "note": "100% 온라인 원격 시험 (aice.study)"
+      },
+      {
+        "round_name": "2027년 제1회 정기검정",
+        "registration": "2027-03-01 ~ 2027-03-19",
+        "exam_date": "2027-03-26 ~ 2027-03-27",
+        "result_date": "추후 공지",
+        "note": "세부 일정은 공식 홈페이지(aice.study) 공지사항 확인 권장"
+      }
+    ]
   }
 }
