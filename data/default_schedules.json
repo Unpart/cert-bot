@@ -1,0 +1,136 @@
+{
+  "bigdata": {
+    "sessions": [
+      {
+        "round_name": "제14회 필기",
+        "registration": "2027-03-08 ~ 2027-03-12",
+        "exam_date": "2027-04-10",
+        "result_date": "2027-04-30",
+        "note": "접수 10:00 ~ 17:59"
+      },
+      {
+        "round_name": "제14회 실기",
+        "registration": "2027-05-24 ~ 2027-05-28",
+        "exam_date": "2027-06-26",
+        "result_date": "2027-07-16",
+        "note": "접수 10:00 ~ 17:59"
+      },
+      {
+        "round_name": "제15회 필기",
+        "registration": "2027-08-02 ~ 2027-08-06",
+        "exam_date": "2027-09-04",
+        "result_date": "2027-09-24",
+        "note": "접수 10:00 ~ 17:59"
+      },
+      {
+        "round_name": "제15회 실기",
+        "registration": "2027-10-25 ~ 2027-10-29",
+        "exam_date": "2027-11-27",
+        "result_date": "2027-12-17",
+        "note": "접수 10:00 ~ 17:59"
+      }
+    ]
+  },
+  "infosec": {
+    "sessions": [
+      {
+        "round_name": "제1회 필기",
+        "registration": "2027-01-25 ~ 2027-01-28",
+        "exam_date": "2027-02-10 ~ 2027-03-05",
+        "result_date": "2027-03-12",
+        "note": "CBT 시험 / 접수 첫날 10:00 ~ 마감일 18:00"
+      },
+      {
+        "round_name": "제1회 실기",
+        "registration": "2027-03-15 ~ 2027-03-18",
+        "exam_date": "2027-04-10 ~ 2027-04-25",
+        "result_date": "2027-05-07",
+        "note": "접수 첫날 10:00 ~ 마감일 18:00"
+      },
+      {
+        "round_name": "제2회 필기",
+        "registration": "2027-05-10 ~ 2027-05-14",
+        "exam_date": "2027-05-24 ~ 2027-06-14",
+        "result_date": "2027-06-18",
+        "note": "CBT 시험"
+      },
+      {
+        "round_name": "제2회 실기",
+        "registration": "2027-06-21 ~ 2027-06-24",
+        "exam_date": "2027-07-24 ~ 2027-08-06",
+        "result_date": "2027-08-27",
+        "note": ""
+      },
+      {
+        "round_name": "제4회 필기",
+        "registration": "2027-08-30 ~ 2027-09-02",
+        "exam_date": "2027-09-13 ~ 2027-10-08",
+        "result_date": "2027-10-15",
+        "note": "CBT 시험 (3회 미실시)"
+      },
+      {
+        "round_name": "제4회 실기",
+        "registration": "2027-10-18 ~ 2027-10-21",
+        "exam_date": "2027-11-13 ~ 2027-11-28",
+        "result_date": "2027-12-10",
+        "note": ""
+      }
+    ]
+  },
+  "toeic": {
+    "sessions": [
+      {
+        "round_name": "제587회",
+        "registration": "2026-11-30 ~ 2027-01-04",
+        "exam_date": "2027-01-16",
+        "result_date": "2027-01-26",
+        "note": "토요일 시험"
+      },
+      {
+        "round_name": "제588회",
+        "registration": "2026-12-14 ~ 2027-01-18",
+        "exam_date": "2027-01-31",
+        "result_date": "2027-02-09",
+        "note": "일요일 시험"
+      },
+      {
+        "round_name": "제589회",
+        "registration": "2026-12-28 ~ 2027-02-01",
+        "exam_date": "2027-02-14",
+        "result_date": "2027-02-25",
+        "note": "일요일 시험"
+      },
+      {
+        "round_name": "제590회",
+        "registration": "2027-01-04 ~ 2027-02-08",
+        "exam_date": "2027-02-21",
+        "result_date": "2027-03-02",
+        "note": "일요일 시험"
+      },
+      {
+        "round_name": "제591회",
+        "registration": "2027-01-11 ~ 2027-02-15",
+        "exam_date": "2027-02-28",
+        "result_date": "2027-03-09",
+        "note": "일요일 시험"
+      }
+    ]
+  },
+  "opic": {
+    "sessions": [
+      {
+        "round_name": "상시 시험 (연중 운영)",
+        "registration": "희망 시험일 최소 2일 전까지 상시 접수",
+        "exam_date": "명절 연휴 제외 거의 매일 시행",
+        "result_date": "응시일 기준 약 5~10일 이내",
+        "note": "주말/취업 시즌은 2~3주 전 예약 권장 (opic.or.kr)"
+      }
+    ]
+  },
+  "sqld": {
+    "sessions": []
+  },
+  "adsp": {
+    "sessions": []
+  }
+}

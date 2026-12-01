@@ -1,0 +1,2 @@
+[console_scripts]
+cert-bot = cert_bot.bot:main
