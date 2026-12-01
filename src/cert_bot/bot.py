@@ -271,9 +271,10 @@ def register_commands(client: CertBotClient) -> None:
         )
         for cert in client.schedules.list_certs():
             kind = "상시 시험" if cert.is_always_open else "정기 시험"
+            fee_line = f"\n• 응시료: {cert.fee}" if cert.fee else ""
             embed.add_field(
                 name=f"{cert.name} (`{cert.cert_id}`)",
-                value=f"• 주관: {cert.organizer}\n• 유형: {cert.category} / {kind}\n• [공식 사이트]({cert.official_url})",
+                value=f"• 주관: {cert.organizer}\n• 유형: {cert.category} / {kind}{fee_line}\n• [공식 사이트]({cert.official_url})",
                 inline=False,
             )
         await interaction.response.send_message(embed=embed, ephemeral=True)

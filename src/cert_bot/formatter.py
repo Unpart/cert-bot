@@ -70,10 +70,14 @@ def build_schedule_embed(
     cert = result.cert
     color = _CATEGORY_COLORS.get(cert.category, 0x6366F1)
 
+    desc = f"주관: **{cert.organizer}** | 분야: `{cert.category}`"
+    if cert.fee:
+        desc += f"\n응시료: **{cert.fee}**"
+
     embed = discord.Embed(
         title=f"📅 {cert.name}",
         url=cert.official_url,
-        description=f"주관: **{cert.organizer}** | 분야: `{cert.category}`",
+        description=desc,
         color=color,
     )
 

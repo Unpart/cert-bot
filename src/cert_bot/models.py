@@ -15,6 +15,7 @@ class CertMetadata:
     category: str  # e.g. "IT/데이터", "보안", "어학"
     aliases: tuple[str, ...] = ()
     is_always_open: bool = False
+    fee: str = ""
 
 
 @dataclass(frozen=True)

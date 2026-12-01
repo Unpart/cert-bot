@@ -21,6 +21,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://www.dataq.or.kr/www/accept/schedule.do",
         category="IT/데이터",
         aliases=("빅데이터", "빅분기", "bigdata", "빅데이터분석기사"),
+        fee="필기 17,800원 / 실기 40,800원",
     ),
     CertMetadata(
         cert_id="infosec",
@@ -29,6 +30,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://www.cq.or.kr",
         category="보안",
         aliases=("정세기", "정보보안", "infosec", "정보보안기사"),
+        fee="필기 19,400원 / 실기 약 22,600원",
     ),
     CertMetadata(
         cert_id="toeic",
@@ -37,6 +39,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://exam.toeic.co.kr/receipt/examSchList.php",
         category="어학",
         aliases=("토익", "toeic", "토익시험"),
+        fee="정기 52,500원 (특별추가 57,700원)",
     ),
     CertMetadata(
         cert_id="opic",
@@ -46,6 +49,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         category="어학",
         aliases=("오픽", "opic", "오픽시험"),
         is_always_open=True,
+        fee="84,000원",
     ),
     CertMetadata(
         cert_id="sqld",
@@ -54,6 +58,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://www.dataq.or.kr/www/accept/schedule.do",
         category="IT/데이터",
         aliases=("sqld", "sql개발자", "sql"),
+        fee="50,000원",
     ),
     CertMetadata(
         cert_id="adsp",
@@ -62,6 +67,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://www.dataq.or.kr/www/accept/schedule.do",
         category="IT/데이터",
         aliases=("adsp", "데이터분석준전문가", "데이터분석"),
+        fee="50,000원",
     ),
     CertMetadata(
         cert_id="linuxmaster",
@@ -70,6 +76,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://www.ihd.or.kr/guidecert1.do",
         category="IT/데이터",
         aliases=("리눅스마스터", "리눅스", "리마", "linuxmaster", "linux"),
+        fee="2급 33,000원·55,000원 / 1급 60,000원·100,000원",
     ),
     CertMetadata(
         cert_id="comhwal",
@@ -79,6 +86,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         category="IT/사무",
         aliases=("컴활", "컴퓨터활용능력", "컴활1급", "컴활2급", "comhwal"),
         is_always_open=True,
+        fee="필기 20,500원 / 실기 25,000원",
     ),
     CertMetadata(
         cert_id="aice_associate",
@@ -87,6 +95,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         official_url="https://aice.study",
         category="IT/데이터",
         aliases=("aice", "aiceassociate", "에이스", "에이스어소시에이트"),
+        fee="80,000원 (제휴대학 30% 할인 가능)",
     ),
     CertMetadata(
         cert_id="claude_cert",
@@ -96,6 +105,7 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         category="IT/데이터",
         aliases=("클로드", "claude", "앤트로픽", "anthropic", "ccar", "ccdv", "ccao"),
         is_always_open=True,
+        fee="Associate $99 / Developer $125 / Architect $125~$175",
     ),
 )
 
