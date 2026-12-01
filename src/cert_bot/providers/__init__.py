@@ -63,6 +63,23 @@ SUPPORTED_CERTS: tuple[CertMetadata, ...] = (
         category="IT/데이터",
         aliases=("adsp", "데이터분석준전문가", "데이터분석"),
     ),
+    CertMetadata(
+        cert_id="linuxmaster",
+        name="리눅스마스터 (1·2급)",
+        organizer="한국정보통신진흥협회 (KAIT)",
+        official_url="https://www.ihd.or.kr/guidecert1.do",
+        category="IT/데이터",
+        aliases=("리눅스마스터", "리눅스", "리마", "linuxmaster", "linux"),
+    ),
+    CertMetadata(
+        cert_id="comhwal",
+        name="컴퓨터활용능력 (컴활)",
+        organizer="대한상공회의소",
+        official_url="https://license.korcham.net",
+        category="IT/사무",
+        aliases=("컴활", "컴퓨터활용능력", "컴활1급", "컴활2급", "comhwal"),
+        is_always_open=True,
+    ),
 )
 
 
@@ -75,6 +92,8 @@ def _build_providers() -> dict[str, ScheduleProvider]:
         "toeic": ToeicProvider(cert_map["toeic"]),
         "infosec": BuiltinScheduleProvider(cert_map["infosec"]),
         "opic": BuiltinScheduleProvider(cert_map["opic"]),
+        "linuxmaster": BuiltinScheduleProvider(cert_map["linuxmaster"]),
+        "comhwal": BuiltinScheduleProvider(cert_map["comhwal"]),
     }
 
 

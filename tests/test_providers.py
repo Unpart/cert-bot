@@ -84,4 +84,6 @@ def test_resolve_cert_aliases(tmp_path: Path) -> None:
     assert service.resolve_cert("정세기").cert_id == "infosec"
     assert service.resolve_cert("토익").cert_id == "toeic"
     assert service.resolve_cert("OPIc").cert_id == "opic"
+    assert service.resolve_cert("리눅스마스터").cert_id == "linuxmaster"
+    assert service.resolve_cert("컴활").cert_id == "comhwal"
     assert service.resolve_cert("없는자격증") is None

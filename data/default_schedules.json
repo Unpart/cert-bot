@@ -132,5 +132,55 @@
   },
   "adsp": {
     "sessions": []
+  },
+  "linuxmaster": {
+    "sessions": [
+      {
+        "round_name": "2급 제2701회 1차 (온라인)",
+        "registration": "2026-12-28 ~ 2027-01-08",
+        "exam_date": "2027-01-30",
+        "result_date": "2027-02-03",
+        "note": "온라인 비대면 시험 / 접수 09:00 ~ 18:00"
+      },
+      {
+        "round_name": "2급 제2701회 2차 (필기)",
+        "registration": "2027-02-01 ~ 2027-02-12",
+        "exam_date": "2027-03-13",
+        "result_date": "2027-04-02",
+        "note": ""
+      },
+      {
+        "round_name": "1급 제2701회 1차",
+        "registration": "2027-01-25 ~ 2027-02-05",
+        "exam_date": "2027-03-13",
+        "result_date": "2027-04-02",
+        "note": ""
+      },
+      {
+        "round_name": "2급 제2702회 1차 (온라인)",
+        "registration": "2027-04-05 ~ 2027-04-16",
+        "exam_date": "2027-05-01",
+        "result_date": "2027-05-05",
+        "note": "온라인 비대면 시험"
+      },
+      {
+        "round_name": "1급 제2701회 2차",
+        "registration": "2027-04-05 ~ 2027-04-16",
+        "exam_date": "2027-05-08",
+        "result_date": "2027-05-28",
+        "note": ""
+      }
+    ]
+  },
+  "comhwal": {
+    "sessions": [
+      {
+        "round_name": "상시 시험 (필기 / 실기)",
+        "registration": "시험일 4일 전까지 상시 접수 (지역 상공회의소별 매주 오픈)",
+        "exam_date": "상시 시행 (시험장별 일정 선택)",
+        "result_date": "필기: 다음 날 10:00 / 실기: 응시 주(수~화) 기준 2주 뒤 화요일 10:00",
+        "note": "KORCHAM PASS 앱 또는 license.korcham.net 에서 잔여 좌석 확인"
+      }
+    ]
   }
 }
