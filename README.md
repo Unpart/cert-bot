@@ -12,6 +12,9 @@
 | `opic` | 오픽 (OPIc) | 멀티캠퍼스 | 상시 시험 안내 및 공식 링크 |
 | `sqld` | SQLD (SQL 개발자) | 한국데이터산업진흥원 (K-Data) | 공식 사이트 실시간 크롤링 |
 | `adsp` | ADsP (데이터분석 준전문가) | 한국데이터산업진흥원 (K-Data) | 공식 사이트 실시간 크롤링 |
+| `linuxmaster` | 리눅스마스터 (1·2급) | 한국정보통신진흥협회 (KAIT) | 내장 공식 일정 (2027년 2701·2702회) |
+| `comhwal` | 컴퓨터활용능력 (컴활) | 대한상공회의소 | 상시 시험 안내 및 공식 링크 |
+| `aice_associate` | AICE Associate | KT · 한국경제신문 | 내장 공식 일정 (2026년 6회·2027년 1회) |
 
 ## 슬래시 명령어
 
@@ -36,7 +39,7 @@
 
 2. **Discord 봇 토큰 설정**:
    - [Discord Developer Portal](https://discord.com/developers/applications)에서 애플리케이션 및 봇 생성
-   - `.env.example`을 복사해 `.env` 파일 생성 후 `DISCORD_BOT_TOKEN` 입력
+   - `.env.example`을 복사해 `.env` 파일 생성 후 `DISCORD_BOT_TOKEN` 입력 (선택사항: `DISCORD_GUILD_ID`, `ALLOWED_CHANNEL_ID`)
    ```powershell
    Copy-Item .env.example .env
    ```
